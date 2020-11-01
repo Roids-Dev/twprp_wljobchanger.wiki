@@ -3,9 +3,9 @@
 ```lua
 -------------------------------------------------
 -- JOB NAME --
-RegisterCommand('EXAMPLE', function()
-    local job1 = EXAMPLE
-    local job2 = 'EXAMPLE'
+RegisterCommand('job_command', function()
+    local job1 = job_name
+    local job2 = 'job_name'
     TriggerServerEvent('wlcheck', job1, job2)
 end)
 -- /JOB NAME --
@@ -17,8 +17,8 @@ end)
 ----- JOB NAME -----
 jobname =
 {
-	"steam:id64hex",--"example 1"
-	"steam:id64hex",--"example 2"	
+	"steam:id64hex",--"Username"
+	"steam:id64hex",--"Username"	
 }
 -----/JOB NAME -----
 ```
