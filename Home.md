@@ -3,12 +3,28 @@
 ```lua
 -------------------------------------------------
 -- JOB NAME --
+-------------------------------------------------
 RegisterCommand('job_command', function()
     local job1 = job_name
     local job2 = 'job_name'
     TriggerServerEvent('wlcheck', job1, job2)
 end)
+-------------------------------------------------
 -- /JOB NAME --
+-------------------------------------------------
+```
+Here's an example
+```lua
+-------------------------------------------------
+-- BANKER --
+-------------------------------------------------
+RegisterCommand('banker', function()
+    local job1 = police
+    local job2 = 'police'
+	TriggerServerEvent('wlcheck', job1, job2)
+end)
+-------------------------------------------------
+-- /BANKER --
 -------------------------------------------------
 ```
 
