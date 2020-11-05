@@ -43,9 +43,8 @@ Here's an example
 ----- BANKER -----
 jobname =
 {
-	"steam:110000105ff47bc",--"Roids#9759"
+	"steam:110007588841dd0",--"Roids#9759"
 	"steam:id64hex",--"Username"	
 }
 -----/BANKER -----
 ```
-I don't actually know whos steam id that is btw. just a random example.
