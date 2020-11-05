@@ -19,8 +19,8 @@ Here's an example
 -- BANKER --
 -------------------------------------------------
 RegisterCommand('banker', function()
-    local job1 = police
-    local job2 = 'police'
+    local job1 = banker
+    local job2 = 'banker'
 	TriggerServerEvent('wlcheck', job1, job2)
 end)
 -------------------------------------------------
@@ -38,3 +38,14 @@ jobname =
 }
 -----/JOB NAME -----
 ```
+Here's an example
+```lua
+----- BANKER -----
+jobname =
+{
+	"steam:110000105ff47bc",--"Roids#9759"
+	"steam:id64hex",--"Username"	
+}
+-----/BANKER -----
+```
+I don't actually know whos steam id that is btw. just a random example.
